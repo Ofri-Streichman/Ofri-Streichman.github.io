@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofri Streichman | Backend Software Engineer | עפרי שטרייכמן</title>
+<meta name="description" content="Ofri Streichman (עפרי שטרייכמן) is a backend software engineer at Microsoft in Tel Aviv, working on distributed real-time analytics (Azure Data Explorer / Kusto) and AI-assisted engineering.">
+<link rel="canonical" href="https://ofri-streichman.github.io/">
+<meta property="og:title" content="Ofri Streichman | Backend Software Engineer">
+<meta property="og:description" content="Backend software engineer at Microsoft, Tel Aviv. Distributed real-time analytics and AI-assisted engineering.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ofri Streichman",
+  "alternateName": ["עפרי שטרייכמן", "עופרי שטרייכמן"],
+  "jobTitle": "Backend Software Engineer",
+  "worksFor": {"@type": "Organization", "name": "Microsoft"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Tel Aviv", "addressCountry": "IL"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"},
+  "knowsAbout": ["Distributed systems", "Real-time analytics", "Azure Data Explorer", "C#", "Microsoft Azure", "AI-assisted software engineering"],
+  "url": "https://ofri-streichman.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/ofristreichman", "https://github.com/Ofri-Streichman"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain, confident; an engineer's calling card, not a pitch
+   IDEA: a live stream of events flowing into a query engine, the thing Ofri builds
+   PICTURE: an SVG of event streams converging on one node, with soft pulses travelling in
+   COLOUR and TYPE: deep sea #0a2540 band, sky #8fd3ff, white, signal pink #ff5c8a; Hanken Grotesk, Rubik for Hebrew
+   LAYOUT: hero band (name over the stream picture), then light sections in one column, Hebrew at the end */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1b2c);--ink:light-dark(#14202e,#e8eef6);--muted:light-dark(#566274,#9fb0c4);--line:light-dark(#e3e8ef,#21344b);--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--link:light-dark(#1f5fbf,#8fd3ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent}
+a:hover,a:focus-visible{border-bottom-color:currentColor}
+a:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.hero{background:var(--sea);color:#fff;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
+.hero-in{max-width:1080px;margin:0 auto;display:grid;gap:8px}
+h1{font-weight:300;font-size:clamp(40px,7vw,72px);line-height:1.02;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--sky);margin:6px 0 0}
+.he-name{font-family:Rubik,sans-serif;color:#c9d6e6;margin:0;font-size:18px}
+.hero .links{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(143,211,255,.5);color:#fff;font-weight:600}
+.btn:hover{background:rgba(143,211,255,.12);border-color:var(--sky)}
+.btn.primary{background:var(--pink);border-color:var(--pink);color:#0a2540}
+.btn.primary:hover{background:#ff7aa0}
+.fig{position:relative;height:clamp(160px,24vw,260px);margin-top:28px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) 24px}
+h2{font-size:24px;font-weight:600;margin:40px 0 10px;line-height:1.2}
+h2:first-child{margin-top:0}
+p{margin:0 0 14px}
+ul{padding-inline-start:20px;margin:0 0 14px}
+li{margin-bottom:8px}
+.tags{color:var(--muted)}
+.he{font-family:Rubik,sans-serif;direction:rtl;text-align:right;border-top:1px solid var(--line);margin-top:44px;padding-top:28px}
+footer{max-width:760px;margin:0 auto;padding:20px max(5vw,16px) 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.pulse{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <h1>Ofri Streichman</h1>
+    <p class="role">Backend software engineer at Microsoft · Tel Aviv</p>
+    <p class="he-name" lang="he">עפרי שטרייכמן</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/ofristreichman">LinkedIn</a>
+      <a class="btn" href="https://github.com/Ofri-Streichman">GitHub</a>
+    </div>
+  </div>
+  <div class="fig" aria-hidden="true"><svg id="flow"></svg></div>
+</header>
+
+<main>
+  <h2>About</h2>
+  <p>I build backend systems that have to stay fast and correct at scale. At Microsoft, I work on Kusto (Azure Data Explorer / Microsoft Fabric Real-Time Intelligence), the engine behind Azure's real-time analytics and log tools.</p>
+  <p>I also care a lot about how teams work. I'm my team's AI champion, building AI agent workflows and reusable skills that take real work off people's plates, and I co-lead GLEAM Israel, Microsoft's LGBTQ+ employee network.</p>
+
+  <h2>What I work on</h2>
+  <ul>
+    <li><strong>Distributed systems:</strong> reliability, performance and memory behavior of a distributed analytics engine.</li>
+    <li><strong>AI-assisted engineering:</strong> a multi-agent workflow that triages production failures, and 30+ reusable AI agent skills.</li>
+    <li><strong>Community:</strong> growing GLEAM Israel's events, volunteering and fundraising with community partners.</li>
+  </ul>
+  <p class="tags">C# · .NET · Azure · KQL · Python · JavaScript / React · Node.js</p>
+
+  <h2>Background</h2>
+  <ul>
+    <li>Microsoft, Software Engineer (2025 to now), after a year as an intern on the same team</li>
+    <li>PsyAct Lab, Tel Aviv University, Full Stack Engineer (2023 to 2024)</li>
+    <li>BSc in Computer Science, Tel Aviv University, Mandel Program for Humanities in STEM</li>
+  </ul>
+
+  <h2>In the press</h2>
+  <ul>
+    <li><a href="https://www.mako.co.il/pride-pride-events/Article-e0dd947f93dae91027.htm">Mako: how Israeli tech marks Pride Month</a> (Hebrew, June 2026)</li>
+    <li><a href="https://www.pc.co.il/tag/%D7%A2%D7%A4%D7%A8%D7%99-%D7%A9%D7%98%D7%A8%D7%99%D7%99%D7%9B%D7%9E%D7%9F/">People &amp; Computers: Pride Month at Microsoft Israel</a> (Hebrew, June 2026)</li>
+  </ul>
+
+  <section class="he" lang="he">
+    <h2>עפרי שטרייכמן</h2>
+    <p>אני מפתח תוכנה בצד השרת במיקרוסופט בתל אביב. אני עובד על Kusto (Azure Data Explorer), המנוע שמאחורי כלי האנליטיקה בזמן אמת והלוגים של Azure.</p>
+    <p>אני אלוף ה-AI של הצוות שלי, בונה תהליכי עבודה מבוססי סוכני AI, ומוביל במשותף את GLEAM ישראל, קהילת הלהט״ב של מיקרוסופט. בוגר מדעי המחשב באוניברסיטת תל אביב.</p>
+    <p><a href="https://www.linkedin.com/in/ofristreichman">LinkedIn</a> · <a href="https://github.com/Ofri-Streichman">GitHub</a></p>
+  </section>
+</main>
+<footer>© 2026 Ofri Streichman</footer>
+
+<script>
+{
+  const s = document.getElementById('flow');
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight;
+    const cx = W * 0.82, cy = H * 0.55, n = W < 520 ? 5 : 9;
+    let paths = '', dots = '';
+    for (let i = 0; i < n; i++) {
+      const y0 = H * (0.12 + 0.76 * i / (n - 1));
+      const d = `M0,${y0.toFixed(1)} C${(W*0.35).toFixed(1)},${y0.toFixed(1)} ${(W*0.55).toFixed(1)},${cy.toFixed(1)} ${cx.toFixed(1)},${cy.toFixed(1)}`;
+      paths += `<path id="p${i}" d="${d}" fill="none" stroke="#8fd3ff" stroke-opacity="${(0.18 + 0.05 * (i % 3)).toFixed(2)}" stroke-width="1.5"/>`;
+      dots += `<circle class="pulse" r="3" fill="${i % 4 === 0 ? '#ff5c8a' : '#8fd3ff'}"><animateMotion dur="${(3 + (i % 4) * 0.7).toFixed(1)}s" begin="${(i * 0.37).toFixed(2)}s" repeatCount="indefinite"><mpath href="#p${i}"/></animateMotion></circle>`;
+    }
+    const out = `<path d="M${cx.toFixed(1)},${cy.toFixed(1)} L${W},${cy.toFixed(1)}" stroke="#ff5c8a" stroke-width="2.5" stroke-opacity=".85"/>`;
+    const node = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="22" fill="#0a2540" stroke="#8fd3ff" stroke-width="2"/><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="8" fill="#ff5c8a"/>`;
+    s.innerHTML = paths + out + dots + node;
+  };
+  const ro = new ResizeObserver(draw);
+  ro.observe(s);
+}
+</script>
+</body>
+</html>
